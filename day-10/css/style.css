@@ -46,7 +46,7 @@ main {
 
 /* ID Selector - use only once */
 #main-title {
-  text-transform: uppercase;
+  text-transform: uppercase;colour: white;
 }
 
 footer {
