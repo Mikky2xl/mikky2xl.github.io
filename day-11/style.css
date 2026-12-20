@@ -1,4 +1,4 @@
 h1 { color: blue; }        /* element: 0,0,0,1 */
 .heading { color: green; } /* class:   0,0,1,0 */
 #title { color: red; }     /* ID:      0,1,0,0 */
-.heading { color: orange; }
+
