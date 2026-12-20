@@ -8,3 +8,22 @@ body {
   font-family: Arial, sans-serif;
   border: 3px solid black;
 }
+
+/* #title - ID - specificity 0,1,0,0 */
+#title { color: red; }
+
+/* .heading - class - specificity 0,0,1,0 */
+.heading { color: green; }
+
+/* .heading - class - specificity 0,0,1,0 - later wins tie */
+.heading { color: orange; }
+
+/* h1 - element - specificity 0,0,0,1 */
+h1 { color: blue; }
+
+/* body - element - specificity 0,0,0,1 */
+body {
+  color: brown;
+  font-family: Arial, sans-serif;
+  border: 3px solid black;
+}
