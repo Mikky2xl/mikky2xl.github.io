@@ -3,4 +3,8 @@
 .heading { color: orange; }
 h1 { color: purple !important; }
 
-
+body {
+  color: brown;
+  font-family: Arial, sans-serif;
+  border: 3px solid black;
+}
