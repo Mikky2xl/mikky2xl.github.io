@@ -1,14 +1,3 @@
-#title { color: red; }     /* ID:      0,1,0,0 */
-.heading { color: green; } /* class:   0,0,1,0 */
-.heading { color: orange; }
-h1 { color:blue; }
-
-body {
-  color: brown;
-  font-family: Arial, sans-serif;
-  border: 3px solid black;
-}
-
 /* #title - ID - specificity 0,1,0,0 */
 #title { color: red; }
 
