@@ -1,1 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 15 - Flexbox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+  <nav class="navbar">
+    <a href="#" class="logo">Mikky2xl</a>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#practice">Practice</a></li>
+      <li><a href="../day-12/">My CV</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <h1>Michael Oluwagbemiga Ayanbode</h1>
+      <p>Frontend Developer in Training</p>
+      <p>This hero is centered both ways with Flexbox.</p>
+      <a href="#services" class="hero-button">View My Services</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="practice">
+      <h2>Flexbox Practice</h2>
+      <p>These 4 boxes use justify-content: space-between, align-items: center, and gap: 16px.</p>
+      <div class="practice-container">
+        <div class="practice-box box-a">1</div>
+        <div class="practice-box box-b">2</div>
+        <div class="practice-box box-c">3</div>
+        <div class="practice-box box-d">4</div>
+      </div>
+
+      <p>This container uses flex-direction: column, so the main axis is now vertical.</p>
+      <div class="column-container">
+        <div class="practice-box box-a">A</div>
+        <div class="practice-box box-b">B</div>
+        <div class="practice-box box-c">C</div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>My Services</h2>
+      <div class="services">
+        <article class="service-card">
+          <h3>Web Design</h3>
+          <p>Clean, simple websites built with HTML and CSS, with a clear layout and colours that match your brand.</p>
+        </article>
+
+        <article class="service-card">
+          <h3>Photography</h3>
+          <p>Quality photos for profiles, events, and social media, presented in a neat online gallery.</p>
+        </article>
+
+        <article class="service-card">
+          <h3>Tutoring</h3>
+          <p>Patient help with HTML and CSS basics for beginners, explained step by step with practice projects.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built with Flexbox - Day 15</p>
+  </footer>
+
+</body>
+</html>
