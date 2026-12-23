@@ -1,1 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 14 - CSS Positioning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
 
+  <nav class="navbar">
+    <a href="#top">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Michael Oluwagbemiga Ayanbode</h1>
+    <p>Frontend Developer in Training</p>
+    <p>Scroll down. The navbar will stick to the top.</p>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="practice-box">Relative Box</div>
+      <p>This blue box uses position: relative with top and left, so it moved from its normal place but its original space is still reserved.</p>
+      <p>I am learning HTML and CSS by building a project every day. Positioning lets me control exactly where elements sit on the page.</p>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <div class="card">
+        <span class="badge">NEW</span>
+        <h3>CSS Positioning</h3>
+        <p>This card is position: relative. The NEW badge inside it is position: absolute, so it sits at the top right corner of this card, not the whole page.</p>
+      </div>
+      <p>Static is the default. Relative moves an element from its normal place. Absolute positions against the nearest positioned parent.</p>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="overlap-area">
+        <div class="box-one">Box 1</div>
+        <div class="box-two">Box 2</div>
+      </div>
+      <p>These two boxes overlap on purpose. Box 2 is on top because it has a higher z-index. That is how I solved the overlap problem.</p>
+      <p>Day 12: Styled CV. Day 13: Box Model Profile Card. Day 14: Positioning with sticky navbar and back-to-top button.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>GitHub: <a href="https://github.com/Mikky2xl" target="_blank">github.com/Mikky2xl</a></p>
+      <p>My CV: <a href="../day-12/" target="_blank">View my CV</a></p>
+      <p>Use the button in the bottom right corner to go back to the top. It uses position: fixed, so it stays on screen while you scroll.</p>
+    </section>
+  </main>
+
+  <a href="#top" class="back-to-top">↑ Top</a>
+
+</body>
+</html>
